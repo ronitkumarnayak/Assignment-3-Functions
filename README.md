@@ -1,1 +1,6 @@
-# Assignment-3-Functions
+# Assignment-3-Functions and Modules
+This program demonstrates a simple implementation of a factorial calculator using Python. It defines a function named `factorial()` that accepts a number as an argument and computes its factorial using an iterative loop. The program includes basic input validation by handling negative numbers, since factorials are mathematically undefined for values less than zero. After defining the function, a sample number is passed to it, and the calculated result is printed in a clear, formatted output. This example is intended to illustrate fundamental programming concepts such as functions, loops, conditional statements, return values, and formatted printing in Python.
+
+# Math Operations Using Python `math` Module
+
+This Python program demonstrates how to perform mathematical calculations using the built-in `math` module. The program prompts the user to enter a numeric value and then computes three different mathematical results based on the input. It calculates the square root of the number, the natural logarithm (log base *e*), and the sine of the number where the input is treated as radians. The program also includes basic validation to ensure the number is valid for operations such as square root and logarithm, which require positive values. This example helps illustrate user input handling, use of external modules, mathematical functions, and formatted output in Python.
